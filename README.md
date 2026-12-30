@@ -1,33 +1,14 @@
-# Hi, I'm Lily! 🌱
+# Hi, I'm Lily 🌱
 
-**Cognitive Science · STEM Education · Technology**
+I'm a cognitive science student at UC Santa Cruz with a background in mathematics, engineering, and STEM education.
 
-I'm a student and educational advocate interested in the intersections of cognition, technology, science, and accessible education.
+I like understanding how things work, building tools that make everyday tasks easier, and occasionally getting carried away with a new idea.
 
-I enjoy exploring how things work, building useful tools, and finding ways to make learning more accessible.
+## Selected Projects
 
-## Currently exploring
+### [JellyForge Studio](https://github.com/jellyforge-project/studio)
+A free, local-first workspace for creating, organizing, and formatting academic documents.
 
-- Cognitive science and neuroscience
-- Computational mathematics
-- Educational technology
-- Open-source software
-- Scientific modeling and research
+## Elsewhere
 
-## What I'm building
-
-### Print Studio
-
-A free, local-first academic publishing workspace designed around student independence, privacy, and ownership.
-
-`JavaScript` `HTML` `CSS`
-
-Currently in development.
-
-## A little about my approach
-
-I believe technology should expand our ability to learn, create, and explore without creating unnecessary barriers or dependencies.
-
----
-
-[My personal portfolio](https://lillianbeardenswedlowportfolio.blot.im/)
+[Personal Portfolio](https://lillianbeardenswedlowportfolio.blot.im/)
