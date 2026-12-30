@@ -8,6 +8,4 @@ I like understanding how things work, building tools that make everyday tasks ea
 
 [JellyForge Studio](https://github.com/jellyforge-project/studio): A free, local-first workspace for creating, organizing, and formatting academic documents.
 
-**Learn More About Me** 🌸
-
-[Personal Portfolio](https://lillianbeardenswedlowportfolio.blot.im/)
+*Learn More About Me* 🌸 [Personal Portfolio](https://lillianbeardenswedlowportfolio.blot.im/)
